@@ -1,5 +1,5 @@
 Name:		superlight
-Version:	1.0.8
+Version:	1.0.11
 Release:	1
 Summary:	System Monitor for Linux desktops
 License:        GPL-3+
